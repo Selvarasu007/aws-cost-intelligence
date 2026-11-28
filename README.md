@@ -328,9 +328,9 @@ This project is licensed under the **MIT License**.
 
 # Author
 
-**Sudharsan T P**
+**Selvarasu**
 
-GitHub: https://github.com/sudharsantp
+GitHub: https://github.com/Selvarasu007
 
 ---
 
